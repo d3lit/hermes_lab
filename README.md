@@ -1,6 +1,6 @@
 # Houdini Experiments
 
-Version-controlled workspace for Houdini procedural and Solaris/USD experiments.
+Version-controlled workspace for Houdini procedural and Solaris/USD experiments. Keep **all experiment reports and results** here, alongside the project files; do not leave final reports or measured outputs only in chat or scratch folders.
 
 ## Projects
 
