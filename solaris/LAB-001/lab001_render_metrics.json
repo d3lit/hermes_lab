@@ -1,0 +1,32 @@
+{
+  "ceramic": {
+    "bytes": 429619,
+    "errors": [],
+    "image": "/Users/dennydelito/hermes_lab/solaris/LAB-001/previews/ceramic.exr",
+    "loppath": "/stage/karma_settings_ceramic",
+    "ok": true,
+    "renderer": "BRAY_HdKarma",
+    "seconds": 3.9195642919949023,
+    "warnings": []
+  },
+  "emissive": {
+    "bytes": 362360,
+    "errors": [],
+    "image": "/Users/dennydelito/hermes_lab/solaris/LAB-001/previews/emissive.exr",
+    "loppath": "/stage/karma_settings_emissive",
+    "ok": true,
+    "renderer": "BRAY_HdKarma",
+    "seconds": 3.0679172499949345,
+    "warnings": []
+  },
+  "metal": {
+    "bytes": 514340,
+    "errors": [],
+    "image": "/Users/dennydelito/hermes_lab/solaris/LAB-001/previews/metal.exr",
+    "loppath": "/stage/karma_settings_metal",
+    "ok": true,
+    "renderer": "BRAY_HdKarma",
+    "seconds": 3.594516500001191,
+    "warnings": []
+  }
+}

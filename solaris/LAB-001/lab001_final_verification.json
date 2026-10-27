@@ -1,0 +1,196 @@
+{
+  "camera": {
+    "aspect_x": 16.0,
+    "aspect_y": 9.0,
+    "focal_length_mm": 35.0,
+    "node": "/stage/main_camera",
+    "z": 8.5
+  },
+  "files_bytes": {
+    "LAB-001.hip": 740182,
+    "previews/LAB001_ceramic.png": 566564,
+    "previews/LAB001_emissive.png": 329122,
+    "previews/LAB001_metal.png": 664501,
+    "previews/ceramic.exr": 429619,
+    "previews/emissive.exr": 362360,
+    "previews/metal.exr": 514340,
+    "usd/LAB-001_common_scene.usdnc": 5643,
+    "usd/LAB-001_separate_assets.usdnc": 6266,
+    "usd/LAB-001_variants.usdnc": 6300
+  },
+  "hip_bytes": 740182,
+  "houdini_version": "21.0.729",
+  "project": "/Users/dennydelito/hermes_lab/solaris/LAB-001",
+  "render_metrics": {
+    "ceramic": {
+      "bytes": 429619,
+      "errors": [],
+      "image": "/Users/dennydelito/hermes_lab/solaris/LAB-001/previews/ceramic.exr",
+      "loppath": "/stage/karma_settings_ceramic",
+      "ok": true,
+      "renderer": "BRAY_HdKarma",
+      "seconds": 3.9195642919949023,
+      "warnings": []
+    },
+    "emissive": {
+      "bytes": 362360,
+      "errors": [],
+      "image": "/Users/dennydelito/hermes_lab/solaris/LAB-001/previews/emissive.exr",
+      "loppath": "/stage/karma_settings_emissive",
+      "ok": true,
+      "renderer": "BRAY_HdKarma",
+      "seconds": 3.0679172499949345,
+      "warnings": []
+    },
+    "metal": {
+      "bytes": 514340,
+      "errors": [],
+      "image": "/Users/dennydelito/hermes_lab/solaris/LAB-001/previews/metal.exr",
+      "loppath": "/stage/karma_settings_metal",
+      "ok": true,
+      "renderer": "BRAY_HdKarma",
+      "seconds": 3.594516500001191,
+      "warnings": []
+    }
+  },
+  "shared_karma_settings": {
+    "ceramic": {
+      "camera": "/World/Camera/MainCamera",
+      "dooutputcs": "on",
+      "engine": "cpu",
+      "outputcs": "sRGB - Texture",
+      "res_mode": "autoheight",
+      "resolutionx": "960",
+      "samplesperpixel": "16"
+    },
+    "emissive": {
+      "camera": "/World/Camera/MainCamera",
+      "dooutputcs": "on",
+      "engine": "cpu",
+      "outputcs": "sRGB - Texture",
+      "res_mode": "autoheight",
+      "resolutionx": "960",
+      "samplesperpixel": "16"
+    },
+    "metal": {
+      "camera": "/World/Camera/MainCamera",
+      "dooutputcs": "on",
+      "engine": "cpu",
+      "outputcs": "sRGB - Texture",
+      "res_mode": "autoheight",
+      "resolutionx": "960",
+      "samplesperpixel": "16"
+    }
+  },
+  "switch_benchmark": {
+    "geometry_representation": "UsdGeomSphere analytic primitive (no polygon vertex/index payload)",
+    "houdini_version": "21.0.729",
+    "measurement_method": "in-memory USD Python API after Stage.Open; 60 warm-up switches, then 600 measured operations cycling ceramic/metal/emissive; variant operation = SetVariantSelection + resolve computed material binding; separate operation = author visibility on three asset roots; timings include Python/USD API call overhead, exclude file opening and rendering.",
+    "separate_bytes": 6266,
+    "separate_geometry_prim_count": 3,
+    "separate_open_seconds": 0.00047045799146872014,
+    "separate_stage": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_separate_assets.usdnc",
+    "separate_visibility_switch": {
+      "max_us": 11.875,
+      "mean_us": 8.369006666666667,
+      "median_us": 8.333,
+      "min_us": 8.083,
+      "p95_us": 8.667,
+      "samples": 600
+    },
+    "variant_bytes": 6300,
+    "variant_default": "ceramic",
+    "variant_geometry_prim_count": 1,
+    "variant_minus_separate_bytes": 34,
+    "variant_names": [
+      "ceramic",
+      "emissive",
+      "metal"
+    ],
+    "variant_open_seconds": 0.14231199999630917,
+    "variant_stage": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_variants.usdnc",
+    "variant_switch": {
+      "max_us": 85.167,
+      "mean_us": 16.902933333333333,
+      "median_us": 14.625,
+      "min_us": 13.5,
+      "p95_us": 26.5,
+      "samples": 600
+    },
+    "variant_vs_separate_percent": 0.5426109160548994
+  },
+  "usd_export_metrics": {
+    "common_file": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_common_scene.usdnc",
+    "common_file_bytes": 5643,
+    "houdini_version": "21.0.729",
+    "materialx_shader_ids": {
+      "ceramic": "ND_standard_surface_surfaceshader",
+      "emissive": "ND_standard_surface_surfaceshader",
+      "metal": "ND_standard_surface_surfaceshader"
+    },
+    "separate_file": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_separate_assets.usdnc",
+    "separate_file_bytes": 6266,
+    "separate_geometry_count": 3,
+    "separate_visibility": {
+      "ceramic": "inherited",
+      "emissive": "invisible",
+      "metal": "invisible"
+    },
+    "stage_paths": [
+      "/World",
+      "/World/Asset",
+      "/World/Asset/Geometry",
+      "/World/Camera",
+      "/World/Camera/MainCamera",
+      "/World/Lights",
+      "/World/Lights/Environment",
+      "/World/Lights/Key",
+      "/World/Looks",
+      "/World/Looks/ceramic",
+      "/World/Looks/ceramic/ceramic_preview",
+      "/World/Looks/ceramic/ceramic_surface",
+      "/World/Looks/emissive",
+      "/World/Looks/emissive/emissive_preview",
+      "/World/Looks/emissive/emissive_surface",
+      "/World/Looks/metal",
+      "/World/Looks/metal/metal_preview",
+      "/World/Looks/metal/metal_surface"
+    ],
+    "variant_checks": {
+      "ceramic": {
+        "binding_targets": [
+          "/World/Looks/ceramic"
+        ],
+        "computed_material": "/World/Looks/ceramic",
+        "geometry_type": "Sphere",
+        "selection": "ceramic"
+      },
+      "emissive": {
+        "binding_targets": [
+          "/World/Looks/emissive"
+        ],
+        "computed_material": "/World/Looks/emissive",
+        "geometry_type": "Sphere",
+        "selection": "emissive"
+      },
+      "metal": {
+        "binding_targets": [
+          "/World/Looks/metal"
+        ],
+        "computed_material": "/World/Looks/metal",
+        "geometry_type": "Sphere",
+        "selection": "metal"
+      }
+    },
+    "variant_default_selection": "ceramic",
+    "variant_file": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_variants.usdnc",
+    "variant_file_bytes": 6300,
+    "variant_geometry_count": 1,
+    "variant_geometry_definitions_in_root_layer": 1,
+    "variant_names": [
+      "ceramic",
+      "emissive",
+      "metal"
+    ]
+  }
+}

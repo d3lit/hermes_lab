@@ -1,0 +1,37 @@
+{
+  "geometry_representation": "UsdGeomSphere analytic primitive (no polygon vertex/index payload)",
+  "houdini_version": "21.0.729",
+  "measurement_method": "in-memory USD Python API after Stage.Open; 60 warm-up switches, then 600 measured operations cycling ceramic/metal/emissive; variant operation = SetVariantSelection + resolve computed material binding; separate operation = author visibility on three asset roots; timings include Python/USD API call overhead, exclude file opening and rendering.",
+  "separate_bytes": 6266,
+  "separate_geometry_prim_count": 3,
+  "separate_open_seconds": 0.00047045799146872014,
+  "separate_stage": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_separate_assets.usdnc",
+  "separate_visibility_switch": {
+    "max_us": 11.875,
+    "mean_us": 8.369006666666667,
+    "median_us": 8.333,
+    "min_us": 8.083,
+    "p95_us": 8.667,
+    "samples": 600
+  },
+  "variant_bytes": 6300,
+  "variant_default": "ceramic",
+  "variant_geometry_prim_count": 1,
+  "variant_minus_separate_bytes": 34,
+  "variant_names": [
+    "ceramic",
+    "emissive",
+    "metal"
+  ],
+  "variant_open_seconds": 0.14231199999630917,
+  "variant_stage": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_variants.usdnc",
+  "variant_switch": {
+    "max_us": 85.167,
+    "mean_us": 16.902933333333333,
+    "median_us": 14.625,
+    "min_us": 13.5,
+    "p95_us": 26.5,
+    "samples": 600
+  },
+  "variant_vs_separate_percent": 0.5426109160548994
+}

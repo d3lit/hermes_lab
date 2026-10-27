@@ -1,0 +1,16 @@
+.DS_Store
+**/.DS_Store
+
+# Houdini backups and transient simulation/cache files
+*.hip.autosave
+*.hip~
+*.sim
+*.sim.gz
+*.bgeo
+*.bgeo.sc
+*.vdb
+*.cache
+
+# Python
+__pycache__/
+*.py[cod]

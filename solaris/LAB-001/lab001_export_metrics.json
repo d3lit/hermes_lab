@@ -1,0 +1,74 @@
+{
+  "common_file": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_common_scene.usdnc",
+  "common_file_bytes": 5643,
+  "houdini_version": "21.0.729",
+  "materialx_shader_ids": {
+    "ceramic": "ND_standard_surface_surfaceshader",
+    "emissive": "ND_standard_surface_surfaceshader",
+    "metal": "ND_standard_surface_surfaceshader"
+  },
+  "separate_file": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_separate_assets.usdnc",
+  "separate_file_bytes": 6266,
+  "separate_geometry_count": 3,
+  "separate_visibility": {
+    "ceramic": "inherited",
+    "emissive": "invisible",
+    "metal": "invisible"
+  },
+  "stage_paths": [
+    "/World",
+    "/World/Asset",
+    "/World/Asset/Geometry",
+    "/World/Camera",
+    "/World/Camera/MainCamera",
+    "/World/Lights",
+    "/World/Lights/Environment",
+    "/World/Lights/Key",
+    "/World/Looks",
+    "/World/Looks/ceramic",
+    "/World/Looks/ceramic/ceramic_preview",
+    "/World/Looks/ceramic/ceramic_surface",
+    "/World/Looks/emissive",
+    "/World/Looks/emissive/emissive_preview",
+    "/World/Looks/emissive/emissive_surface",
+    "/World/Looks/metal",
+    "/World/Looks/metal/metal_preview",
+    "/World/Looks/metal/metal_surface"
+  ],
+  "variant_checks": {
+    "ceramic": {
+      "binding_targets": [
+        "/World/Looks/ceramic"
+      ],
+      "computed_material": "/World/Looks/ceramic",
+      "geometry_type": "Sphere",
+      "selection": "ceramic"
+    },
+    "emissive": {
+      "binding_targets": [
+        "/World/Looks/emissive"
+      ],
+      "computed_material": "/World/Looks/emissive",
+      "geometry_type": "Sphere",
+      "selection": "emissive"
+    },
+    "metal": {
+      "binding_targets": [
+        "/World/Looks/metal"
+      ],
+      "computed_material": "/World/Looks/metal",
+      "geometry_type": "Sphere",
+      "selection": "metal"
+    }
+  },
+  "variant_default_selection": "ceramic",
+  "variant_file": "/Users/dennydelito/hermes_lab/solaris/LAB-001/usd/LAB-001_variants.usdnc",
+  "variant_file_bytes": 6300,
+  "variant_geometry_count": 1,
+  "variant_geometry_definitions_in_root_layer": 1,
+  "variant_names": [
+    "ceramic",
+    "emissive",
+    "metal"
+  ]
+}
