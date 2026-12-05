@@ -28,7 +28,7 @@ if (!snapshot.complete) {
 
 Run `node integrations/higgsfield/collector.test.mjs` locally. Mock tests cover paging, duplicates, state preservation, cursor failure, incomplete results and privacy defaults. The function itself was exercised in an isolated JavaScript execution environment with mocked responses; Node and live transport have not been tested.
 
-Only show_generations is invoked. This MCP operation is intended for explicitly requested history browsing and may render galleries. Do not schedule it unattended unless the authorized runtime/provider supports that use. No endpoints, tokens, prompts, signed URLs or real account records are committed. Full params and media URLs are opt-in and must stay in access-controlled artifact storage. Do not publish them to Git. The collector returns metadata, not media bytes; durable download, checksum, atomic storage and incremental reconciliation remain future tasks.
+Only show_generations is invoked. This MCP operation is intended for explicitly requested history browsing and may render galleries. Do not schedule it unattended unless the authorized runtime/provider supports that use. No endpoints, tokens, prompts, signed URLs or real account records are committed. Full params and media URLs are opt-in and must stay in access-controlled artifact storage. Do not publish them to Git. The collector returns metadata, not media bytes; v0.2 adds content-addressed local storage for supplied binary streams and snapshot reconciliation; live download transport, persistent manifest and deployment remain future tasks.
 
 ## Web API discovery
 
@@ -39,3 +39,17 @@ Sources:
 - https://higgsfield.ai/blog/higgsfield-api
 
 This branch is an isolated experiment in a Houdini/Solaris lab repository; merge and deployment require review of the actual Hermes runtime and repository layout.
+
+## v0.2 — Integrity and reconciliation
+
+- `reconcile.mjs`: compare observations from the same explicitly supplied scope. New and changed records, partial and complete non-observations. Never infer deletion from absence. Compare only fields present in both observations. Stable JSON key ordering; signed URLs excluded from comparison.
+- `archive.mjs`: stream authorized binary input into a private temporary file; enforce size limit, compute SHA-256, optionally compare an independently known digest, and publish to a hash-named file using a hard link (no overwrite). Verify existing blob before reuse. Reject empty inputs and corrupt existing blobs. Requires a trusted local archive root on a filesystem supporting hard links. SHA-256 proves byte consistency, not provenance; authenticated fetch, media-type/length validation, manifest linkage and crash recovery are caller responsibilities.
+- No direct HTTP fetching, automatic schedule or deletion behavior. The caller must supply authorized data and secure storage. Do not commit actual media or private snapshots to Git.
+- Tests: 10 reconciliation assertions passed using synthetic snapshots in isolated JavaScript; 11 archive assertions passed using Node.js v22.16.0 and temporary files. Actual Higgsfield media was not downloaded; production Hermes transport and internal HTTP capture remain unverified.
+
+Run:
+```bash
+node integrations/higgsfield/collector.test.mjs
+node integrations/higgsfield/reconcile.test.mjs
+node integrations/higgsfield/archive.test.mjs
+```
